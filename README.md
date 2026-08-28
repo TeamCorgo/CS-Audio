@@ -12,8 +12,8 @@ Loose `.ogg` files can be found in the install directory. Cyberstorm allowed pla
 Next step: Extract the Red Book audio direct from disk (Cannot be done from GOG version).
 
 ## SFX
-Progress: 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ 10%
+Progress: 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ 30%
 
-Progress so far: The `.rbx` have been examined / dumped produceing a collection of `.wax` files. 
+Progress so far: The `.rbx` have been examined / dumped produceing a collection of `.wax` files. 439 `.wax` files are preserved into the museum discovered by file extension. Until all file extensions are match to a purpose there could be addtional SFX files.
 
 Next step: The `.wax` files need slight tweaking to convert into modern `.wav` files. (There already is a [decoder](https://github.com/juanitogan/rbxit/blob/master/tools/wax2wav.py))
