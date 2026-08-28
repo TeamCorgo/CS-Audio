@@ -14,6 +14,6 @@ Next step: Extract the Red Book audio direct from disk (Cannot be done from GOG 
 ## SFX
 Progress: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
 
-Progress so far: The `.rbx` have been examined / dumped produceing a collection of `.wax` files. 439 `.wax` files are preserved and [converted](https://github.com/juanitogan/rbxit/blob/master/tools/wax2wav.py) into `.wav`. 
+Process: The `.rbx` have been examined / dumped produceing a collection of `.wax` files. 439 raw `.wax` files are preserved along with modern [converted](https://github.com/juanitogan/rbxit/blob/master/tools/wax2wav.py) `.wav` files. 
 
-Next step: Consider the possibility that an unknown file extension may also contain SFX information.
+Next step: The files uploaded kept their `DIGI_###.wav` format seen within the `.rbx` files. It would be easier to work with the audio files if they were named based on their content. Consider the possibility that currently unknown file extensions may also contain SFX information.
