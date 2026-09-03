@@ -4,21 +4,26 @@
 
 # Audio
 
-## Music
-Progress: 🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 50%
-
-Loose `.ogg` files can be found in the install directory. Cyberstorm allowed players to 'stream' the [Red Book](https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio) music from the game CD to avoid useing hard drive space (1996 woes). The `.ogg` files should be the same songs as the Red Book audio however the Red Book audio should be higher quality as the provided `.ogg` may have been quality reduced for 1996 resource constraints.
-
-Next step: Extract the Red Book audio direct from disk (Cannot be done from GOG version).
-
-## SFX
 Progress: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
 
-Four hundred thirty-nine files have been processed. Game music is smeared across multiple formats `red book audio`, standalone `.ogg` and mixed in with SFX as `.wax`.
-A document [Audio Manifest](./sfx/audio%20manifest.xlsx) is used to track the file's name and its content in an intellegent mannor.
+All music & SFX have been preserved. No more tools are needed.
 
-Next step: Review [Audio Manifest](./sfx/audio%20manifest.xlsx) for missing entries and update the manifest.
+Next step: 
 
-## Tools
+- Review: [Audio Manifest](./sfx/audio%20manifest.xlsx) for missing entries and update the manifest. 
+- Research needed: The game credits `Loudmouth` for music. This may reveal audio with simular atmosphere to Cyberstorm.
+- Research needed: The game credits `Sound Ideas® sound effects library`. This may reveal where audio was sourced and lead to other SFX with simular atmosphere to Cyberstorm.
+
+
+## Music
+
+Music came in multiple formats and quality to allow users to choose their install footprint (expect duplicates).
+
+## SFX
+
+Four hundred thirty-nine files have been preserved. A document [Audio Manifest](./sfx/audio%20manifest.xlsx) is used to track the file's name and its content in an intellegent mannor.
+
+## Tools used
 `.wax` files were converted useing [SoX](https://sourceforge.net/projects/sox/) into `.wav` files. **SoX** cannot convert the file directly and needs addtional context fed into the conversion process. The application [wax2wav.py](https://github.com/juanitogan/rbxit/blob/master/tools/wax2wav.py) is used to supply **SoX** with everything needed for the conversion.
 
+**Windows Media Player Legacy** was used to convert the CD audio into the modern `.flac` & `.mp3` formats.
