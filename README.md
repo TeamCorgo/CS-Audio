@@ -8,12 +8,11 @@ Progress: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
 
 All music & SFX have been preserved. No more tools are needed.
 
+The game credits [Loudmouth](https://dynamix.fandom.com/wiki/Loudmouth) for music. 
+
 Next step: 
-
 - Review: [Audio Manifest](./sfx/audio%20manifest.xlsx) for missing entries and update the manifest. 
-- Research needed: The game credits `Loudmouth` for music. This may reveal audio with simular atmosphere to Cyberstorm.
 - Research needed: The game credits `Sound Ideas® sound effects library`. This may reveal where audio was sourced and lead to other SFX with simular atmosphere to Cyberstorm.
-
 
 ## Music
 
